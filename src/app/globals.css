@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #111827; /* Charcoal/Dark Slate */
+  --primary: #1C4E3D; /* Forest Green as requested */
+  --primary-hover: #143d2f;
+  --primary-foreground: #ffffff;
+  --muted: #f9fafb;
+  --muted-foreground: #4b5563;
+  --border: #e5e7eb;
+  
+  --accent: #EE6C4D; /* Coral-red line under heading titles */
+  
+  --footer-bg: #1C4E3D; /* Forest Green footer */
+  --footer-text: #ffffff;
+  --footer-muted: #d1d5db;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-footer: var(--footer-bg);
+  --color-footer-foreground: var(--footer-text);
+  --color-footer-muted: var(--footer-muted);
+  
+  --font-sans: var(--font-geist-sans), Inter, system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  @apply antialiased;
+}
+
+/* Custom premium CSS utilities for the B2B feel */
+.underline-accent {
+  position: relative;
+  display: inline-block;
+}
+
+.underline-accent::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 40px;
+  height: 2px;
+  background-color: var(--accent);
+}
+
+.footer-underline-accent {
+  position: relative;
+  display: inline-block;
+}
+
+.footer-underline-accent::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 32px;
+  height: 2px;
+  background-color: var(--accent);
+}
