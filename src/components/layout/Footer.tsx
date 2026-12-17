@@ -2,7 +2,7 @@
 "use client";
 
 import Link from "next/link";
-import { FaLinkedinIn, FaWhatsapp, FaEnvelope, FaPhoneAlt } from "react-icons/fa";
+import { FaLinkedinIn, FaEnvelope, FaPhoneAlt } from "react-icons/fa";
 
 export default function Footer() {
   return (
@@ -30,15 +30,7 @@ export default function Footer() {
             >
               <FaLinkedinIn className="text-[14px]" />
             </a>
-            <a 
-              href="https://wa.me/919897400581" 
-              target="_blank" 
-              rel="noopener noreferrer" 
-              className="flex items-center justify-center w-8 h-8 rounded-full border border-emerald-700 bg-emerald-800/40 hover:bg-primary-hover transition-colors duration-200"
-              aria-label="WhatsApp"
-            >
-              <FaWhatsapp className="text-[15px]" />
-            </a>
+            <a href="/contactus" className="inline-flex items-center gap-2 font-medium underline underline-offset-4">Contact us</a>
           </div>
         </div>
 

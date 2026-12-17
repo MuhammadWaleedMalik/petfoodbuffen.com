@@ -393,9 +393,7 @@ const AlnabiExportsHomePage = () => {
                   <a href="https://www.linkedin.com/company/al-nabi-exports" className="text-white" aria-label="LinkedIn">
                     <i className="fab fa-linkedin fa-lg"></i>
                   </a>
-                  <a href="https://wa.me/+919897400581" target="_blank" className="text-white" aria-label="WhatsApp">
-                    <i className="fab fa-whatsapp fa-lg"></i>
-                  </a>
+                  <a href="/contactus" className="inline-flex items-center gap-2 font-medium underline underline-offset-4">Contact us</a>
                 </div>
               </div>
               <div className="col-md-3 mb-4">
@@ -430,10 +428,8 @@ const AlnabiExportsHomePage = () => {
           </div>
         </footer>
 
-        {/* Floating WhatsApp Button */}
-        <a href="https://wa.me/+919897400581?text=Hello%20AlnabiExports,%20I%20would%20like%20to%20inquire%20about%20your%20products" className="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
-          <i className="fab fa-whatsapp fa-2x"></i>
-        </a>
+        
+        <a href="/contactus" className="inline-flex items-center gap-2 font-medium underline underline-offset-4">Contact us</a>
 
         <style jsx>{`
           .back-to-top {
