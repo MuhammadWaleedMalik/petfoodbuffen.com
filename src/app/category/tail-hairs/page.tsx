@@ -225,7 +225,7 @@ export default function TailHairsPage() {
                 <p></p>
                 <p>Our Premium Tail Hair Category features carefully selected Goat Tail Hair and Buffalo Tail Hair, sourced from healthy livestock and processed to meet the highest industry standards. Known for their durability, strength, and natural texture, these animal fibers are widely used in various commercial and artisanal applications.</p>
                 <p>Goat and buffalo tail hairs are essential materials in the manufacturing of high-quality brushes (such as cosmetic, industrial, and artists' brushes), textiles, upholstery, and traditional crafts. Each batch is thoroughly cleaned, washed, and sterilized to ensure it is free from impurities and safe for immediate use.</p>
-                <p>We offer sorted and graded tail hair in different lengths and colors, accommodating bulk orders with customizable packaging for global export. Trust Alnabi Exports for consistent quality and reliable supply in natural animal fibers.</p>
+                <p>We offer sorted and graded tail hair in different lengths and colors, accommodating bulk orders with customizable packaging for global export. Trust petfoodbuffen.com for consistent quality and reliable supply in natural animal fibers.</p>
                 <p></p>
               </div>
             </div>

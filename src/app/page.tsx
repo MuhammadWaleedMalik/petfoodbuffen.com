@@ -184,7 +184,7 @@ const AlnabiExportsHomePage = () => {
           <div className="container h-100 d-flex align-items-center">
             <div className="row align-items-center g-4 w-100">
               <div className="col-md-12 text-center text-md-start">
-                <h3 className="fw-bold mb-3 text-white">Welcome to Alnabi Exports</h3>
+                <h3 className="fw-bold mb-3 text-white">Welcome to petfoodbuffen.com</h3>
                 <p className="lead mb-2 text-white">Premium Quality Meat & Pet Food Exports Worldwide</p>
                 <p className="text-white mb-4 fs-5 d-none d-md-block">
                   We specialize in exporting high-quality buffalo meat, omasum, bully sticks, and premium dog food products to international markets. With strict quality controls and global compliance standards, we deliver excellence in every shipment.
@@ -223,9 +223,9 @@ const AlnabiExportsHomePage = () => {
             <div className="row align-items-center">
               <div className="col-lg-6 mb-5 mb-lg-0">
                 <div className="about-content">
-                  <h2 className="section-title text-start mb-4">About Alnabi Exports</h2>
+                  <h2 className="section-title text-start mb-4">About petfoodbuffen.com</h2>
                   <p className="lead">
-                    Since 2010, Alnabi Exports has been a trusted name in premium pet food and meat export industry, delivering excellence across global markets.
+                    Since 2010, petfoodbuffen.com has been a trusted name in premium pet food and meat export industry, delivering excellence across global markets.
                   </p>
                   <p>
                     We specialize in high-quality dog chews, frozen meat products, offal, and dried gut products. Our commitment to quality and safety has made us a preferred partner for pet food manufacturers worldwide.
@@ -259,7 +259,7 @@ const AlnabiExportsHomePage = () => {
               </div>
               <div className="col-lg-6">
                 <div className="about-image">
-                  <img src="https://alnabiexports.com/assets/image/banner3.jpg" alt="Modern Food Processing Facility - Alnabi Exports" className="img-fluid rounded-lg w-100" />
+                  <img src="https://alnabiexports.com/assets/image/banner3.jpg" alt="Modern Food Processing Facility - petfoodbuffen.com" className="img-fluid rounded-lg w-100" />
                 </div>
               </div>
             </div>
@@ -270,7 +270,7 @@ const AlnabiExportsHomePage = () => {
         <section id="why-choose-us" className="page-section py-5 bg-light">
           <div className="container">
             <div className="row text-center mb-5">
-              <h2 className="section-title fw-bold">Why Choose Alnabi Exports?</h2>
+              <h2 className="section-title fw-bold">Why Choose petfoodbuffen.com?</h2>
               <p className="section-subtitle text-muted">
                 We partner with leading brands in the US and globally, providing end-to-end solutions from manufacturing to Amazon-ready packaging.
               </p>

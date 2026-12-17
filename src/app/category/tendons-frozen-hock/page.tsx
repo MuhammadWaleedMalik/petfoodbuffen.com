@@ -225,7 +225,7 @@ export default function DryGutsPage() {
                 <p></p>
                 <p>We supply high-quality frozen tendons and hocks, carefully processed from healthy livestock and preserved under strict temperature-controlled environments. These products are rich in collagen and protein, making them highly valuable for both culinary applications—such as traditional soups and slow-cooked dishes—and for the production of premium pet chews.</p>
                 <p>Our tendons and hocks are meticulously cleaned, trimmed, and blast-frozen to maintain their natural integrity and freshness. We offer a variety of packaging options, including bulk cartons and customized packing, to serve the specific needs of wholesalers, importers, and manufacturers globally.</p>
-                <p>Choose Alnabi Exports for consistent quality, safe processing, and reliable supply of frozen tendons and hocks.</p>
+                <p>Choose petfoodbuffen.com for consistent quality, safe processing, and reliable supply of frozen tendons and hocks.</p>
                 <p></p>
               </div>
             </div>

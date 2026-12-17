@@ -225,7 +225,7 @@ export default function OmasumOffalPage() {
                 <p></p>
                 <p>We specialize in the export of high-quality frozen Omasum and Offal, sourced from healthy livestock and processed under stringent hygiene standards. Our offal products are thoroughly cleaned, bleached (or left natural depending on client preference), and expertly frozen to preserve their freshness, texture, and nutritional value.</p>
                 <p>Omasum is a highly sought-after delicacy in many international markets, known for its unique texture and culinary versatility. In addition to omasum, our offal range includes liver, heart, tongue, and other premium by-products. We cater to bulk orders, offering customized packaging and grading to meet the specific demands of importers, distributors, and food processors worldwide.</p>
-                <p>With a commitment to quality and prompt delivery, Alnabi Exports is your trusted partner for premium frozen omasum and offal products.</p>
+                <p>With a commitment to quality and prompt delivery, petfoodbuffen.com is your trusted partner for premium frozen omasum and offal products.</p>
                 <p></p>
               </div>
             </div>
