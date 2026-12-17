@@ -79,16 +79,16 @@ export default function Footer() {
           <ul className="space-y-3.5 text-[14.5px] font-medium text-gray-200">
             <li>
               <a 
-                href="mailto:support@petfoodbuffen.com" 
+                href="mailto:petfoodbuffen@info.com" 
                 className="flex items-center gap-2.5 hover:text-accent transition-colors"
               >
                 <FaEnvelope className="text-[14px] opacity-80" />
-                <span>support@petfoodbuffen.com</span>
+                <span>petfoodbuffen@info.com</span>
               </a>
             </li>
             <li>
               <a 
-                href="tel:+919897400581" 
+                href="tel:12345678" 
                 className="flex items-center gap-2.5 hover:text-accent transition-colors"
               >
                 <FaPhoneAlt className="text-[13px] opacity-80" />

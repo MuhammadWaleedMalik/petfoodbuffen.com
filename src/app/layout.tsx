@@ -17,7 +17,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Petfoodbuffen | Premium B2B Dog Food & Meat Exports Worldwide",
+  icons: {"icon":"/petfoodbuffen.png"},
+
+  title: "petfoodbuffen",
   description: "Petfoodbuffen is a trusted global exporter of premium dog food, bully sticks, frozen buffalo meat, and high-quality offal. Supplying reliability and safety standards worldwide.",
   keywords: "dog food export, frozen buffalo meat, bully sticks wholesale, pet treats supplier, animal hair export, B2B food exports",
   openGraph: {

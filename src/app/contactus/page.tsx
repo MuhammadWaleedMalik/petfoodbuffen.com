@@ -135,7 +135,7 @@ export default function ContactPage() {
               <i className="fas fa-envelope detail-icon" id="email-icon"></i>
               <div className="detail-content">
                 <h3>Email</h3>
-                <p id="contact-email">support@alnabiexports.com</p>
+                <p id="contact-email">petfoodbuffen@info.com</p>
               </div>
             </div>
 
@@ -143,7 +143,7 @@ export default function ContactPage() {
               <i className="fas fa-phone detail-icon" id="phone-icon"></i>
               <div className="detail-content">
                 <h3>Phone</h3>
-                <p id="contact-phone">+91 989-740-0581</p>
+                <p id="contact-phone">12345678</p>
               </div>
             </div>
           </div>
