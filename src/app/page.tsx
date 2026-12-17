@@ -410,7 +410,7 @@ const AlnabiExportsHomePage = () => {
               <div className="col-md-3 mb-4">
                 <h3 className="fs-5 fw-bold mb-3">Contact</h3>
                 <ul className="list-unstyled">
-                  <li className="mb-2"><a href="mailto:petfoodbuffen@info.com" className="text-white-50 text-decoration-none small">petfoodbuffen@info.com</a></li>
+                  <li className="mb-2"><a href="mailto:contact@petfoodbuffen.invalid" className="text-white-50 text-decoration-none small">contact@petfoodbuffen.invalid</a></li>
                   <li className="mb-2"><a href="tel:12345678" className="text-white-50 text-decoration-none small">12345678</a></li>
                 </ul>
               </div>

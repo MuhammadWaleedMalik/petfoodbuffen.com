@@ -65,7 +65,7 @@ export default function PrivacyPolicy() {
             4. Contact Our Compliance Team
           </h2>
           <p>
-            If you have questions about this policy, or wish to update or delete your corporate information from our contact databases, please email us at <a href="mailto:petfoodbuffen@info.com" className="text-primary hover:underline font-bold">petfoodbuffen@info.com</a>.
+            If you have questions about this policy, or wish to update or delete your corporate information from our contact databases, please email us at <a href="mailto:contact@petfoodbuffen.invalid" className="text-primary hover:underline font-bold">contact@petfoodbuffen.invalid</a>.
           </p>
         </div>
 

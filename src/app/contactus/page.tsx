@@ -135,7 +135,7 @@ export default function ContactPage() {
               <i className="fas fa-envelope detail-icon" id="email-icon"></i>
               <div className="detail-content">
                 <h3>Email</h3>
-                <p id="contact-email">petfoodbuffen@info.com</p>
+                <p id="contact-email">contact@petfoodbuffen.invalid</p>
               </div>
             </div>
 

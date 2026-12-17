@@ -79,11 +79,11 @@ export default function Footer() {
           <ul className="space-y-3.5 text-[14.5px] font-medium text-gray-200">
             <li>
               <a 
-                href="mailto:petfoodbuffen@info.com" 
+                href="mailto:contact@petfoodbuffen.invalid" 
                 className="flex items-center gap-2.5 hover:text-accent transition-colors"
               >
                 <FaEnvelope className="text-[14px] opacity-80" />
-                <span>petfoodbuffen@info.com</span>
+                <span>contact@petfoodbuffen.invalid</span>
               </a>
             </li>
             <li>
@@ -92,7 +92,7 @@ export default function Footer() {
                 className="flex items-center gap-2.5 hover:text-accent transition-colors"
               >
                 <FaPhoneAlt className="text-[13px] opacity-80" />
-                <span>+91 9897-400-581</span>
+                <span>12345678</span>
               </a>
             </li>
           </ul>
