@@ -36,21 +36,10 @@ function CheckoutForm() {
   const planKey = (searchParams.get("plan") || "basic").toLowerCase();
   const plan = plans[planKey] || plans.basic;
 
-  const [cardData, setCardData] = useState({
-    cardName: "",
-    cardNumber: "",
-    expiry: "",
-    cvv: "",
-  });
+  
   const [loading, setLoading] = useState(false);
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    let val = e.target.value;
-    if (e.target.name === "cardNumber") val = val.replace(/\D/g, "").slice(0, 16).replace(/(.{4})/g, "$1 ").trim();
-    if (e.target.name === "expiry") val = val.replace(/\D/g, "").slice(0, 4).replace(/^(\d{2})(\d)/, "$1/$2");
-    if (e.target.name === "cvv") val = val.replace(/\D/g, "").slice(0, 4);
-    setCardData({ ...cardData, [e.target.name]: val });
-  };
+  
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -130,110 +119,16 @@ function CheckoutForm() {
             <div className="flex items-center gap-3">
               <FaCreditCard className="text-white text-2xl" />
               <div>
-                <h1 className="text-xl font-black text-white">Payment Details</h1>
-                <p className="text-red-100 text-xs">This is a test environment — use any card number</p>
+                <h1 className="text-xl font-black text-white">Demo checkout</h1>
+                <p className="text-red-100 text-xs">Demo orders do not incur charges.</p>
               </div>
             </div>
           </div>
           <div className="px-8 py-7">
             <form onSubmit={handleSubmit} className="space-y-5">
-              {/* Card Name */}
-              <div>
-                <label className="block text-sm font-semibold text-gray-700 mb-1.5">Cardholder Name</label>
-                <input
-                  type="text"
-                  name="cardName"
-                  id="checkout-cardname"
-                  value={cardData.cardName}
-                  onChange={handleChange}
-                  required
-                  placeholder="John Doe"
-                  className="w-full px-4 py-3 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-red-500 bg-gray-50"
-                />
-              </div>
-
-              {/* Card Number */}
-              <div>
-                <label className="block text-sm font-semibold text-gray-700 mb-1.5">Card Number</label>
-                <div className="relative">
-                  <FaCreditCard className="absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-sm" />
-                  <input
-                    type="text"
-                    name="cardNumber"
-                    id="checkout-cardnumber"
-                    value={cardData.cardNumber}
-                    onChange={handleChange}
-                    required
-                    placeholder="4242 4242 4242 4242"
-                    className="w-full pl-10 pr-4 py-3 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-red-500 bg-gray-50 font-mono"
-                  />
-                </div>
-              </div>
-
-              {/* Expiry & CVV */}
-              <div className="grid grid-cols-2 gap-4">
-                <div>
-                  <label className="block text-sm font-semibold text-gray-700 mb-1.5">Expiry Date</label>
-                  <div className="relative">
-                    <FaCalendarAlt className="absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-sm" />
-                    <input
-                      type="text"
-                      name="expiry"
-                      id="checkout-expiry"
-                      value={cardData.expiry}
-                      onChange={handleChange}
-                      required
-                      placeholder="MM/YY"
-                      className="w-full pl-10 pr-4 py-3 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-red-500 bg-gray-50 font-mono"
-                    />
-                  </div>
-                </div>
-                <div>
-                  <label className="block text-sm font-semibold text-gray-700 mb-1.5">CVV</label>
-                  <div className="relative">
-                    <FaLock className="absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-sm" />
-                    <input
-                      type="text"
-                      name="cvv"
-                      id="checkout-cvv"
-                      value={cardData.cvv}
-                      onChange={handleChange}
-                      required
-                      placeholder="•••"
-                      className="w-full pl-10 pr-4 py-3 border border-gray-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-red-500 bg-gray-50 font-mono"
-                    />
-                  </div>
-                </div>
-              </div>
-
-              {/* Test Cards Note */}
-              <div className="bg-yellow-50 border border-yellow-200 rounded-xl p-3 text-xs text-yellow-800">
-                <strong>Test Card:</strong> 4242 4242 4242 4242 | Expiry: 12/26 | CVV: 123
-              </div>
-
-              <motion.button
-                type="submit"
-                disabled={loading}
-                whileHover={{ scale: 1.01 }}
-                whileTap={{ scale: 0.99 }}
-                className="w-full py-4 bg-gradient-to-r from-red-600 to-red-700 text-white font-black rounded-xl text-sm shadow-lg hover:from-red-700 hover:to-red-800 transition-all disabled:opacity-60"
-              >
-                {loading ? (
-                  <span className="flex items-center justify-center gap-2">
-                    <svg className="animate-spin h-4 w-4 text-white" viewBox="0 0 24 24" fill="none">
-                      <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
-                      <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z" />
-                    </svg>
-                    Processing...
-                  </span>
-                ) : `Pay $${plan.price}.00 — Subscribe to ${plan.name}`}
-              </motion.button>
-
-              <div className="flex items-center justify-center gap-2 text-xs text-gray-400">
-                <FaLock className="text-green-500" />
-                <span>Secured & Encrypted — Test Environment</span>
-              </div>
-            </form>
+                <p role="note">Demo checkout. No payment will be charged.</p>
+                <button type="submit" className="w-full rounded-xl bg-red-700 px-5 py-3 font-semibold text-white" disabled={loading}>Confirm demo checkout</button>
+              </form>
           </div>
         </div>
       </motion.div>

@@ -25,7 +25,7 @@ export async function POST(req: Request) {
     user.packages.push({ planName, status: 'active' });
     await user.save();
 
-    return NextResponse.json({ message: 'Plan purchased successfully', packages: user.packages }, { status: 200 });
+    return NextResponse.json({ message: 'Demo checkout complete.', packages: user.packages }, { status: 200 });
   } catch (error: any) {
     return NextResponse.json({ message: error.message || 'Internal Server Error' }, { status: 500 });
   }
